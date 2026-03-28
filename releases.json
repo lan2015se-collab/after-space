@@ -1,0 +1,14 @@
+{
+  "latestVersion": "1.3.0",
+  "downloads": {
+    "windows": {
+      "version": "1.3.0",
+      "path": "./downloads/windows/AFTER SPACE Setup 1.3.0.exe"
+    },
+    "android": {
+      "available": true,
+      "version": "0.1.0",
+      "path": "./downloads/android/AFTER SPACE Mobile 0.1.0.apk"
+    }
+  }
+}
