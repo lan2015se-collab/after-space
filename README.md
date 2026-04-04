@@ -1,68 +1,69 @@
 # AFTER SPACE
 
-AFTER SPACE 是一個使用 Electron + Three.js 製作的 Windows 方塊生存遊戲原型。  
-這個版本包含帳號註冊、多世界存檔、第三人稱鏡頭、超大型地圖載入、建造欄、物品箱、白天黑夜、怪物與掉落物。
+AFTER SPACE 是一款以 Electron、Three.js 與 Capacitor 製作的方塊生存建造遊戲原型，提供 Windows 安裝版與 Android 手機版。
 
 ## 目前功能
 
-- 全繁體中文介面，按 `Caps Lock` 可切換中英文
-- 註冊帳號後會記住帳號，除非手動註銷
-- `方向鍵` 移動，`Space` 跳躍，`Shift` 衝刺
+- 帳號註冊與記住登入狀態
+- 多世界存檔
+- 超大型方塊地圖與區塊載入
+- 日夜循環、怪物、生存戰鬥
+- 第三人稱與第一人稱切換
+- 手機觸控 HUD、滑動移動、建造選單
+- GitHub Pages 官方網站與下載頁
+
+## 操作
+
+### Windows
+
+- 方向鍵移動
+- `Space` 跳躍
+- `Shift` 衝刺
+- 左鍵揮劍或挖掘
+- 右鍵放置方塊
 - `V` 切換第一人稱 / 第三人稱
-- `左鍵` 揮劍或挖掘
-- `右鍵` 放置方塊
 - `I` 開啟物品箱
-- 1 秒挖掘
-- 掉出地圖外自動重生
-- 多世界本機存檔
+- `Caps Lock` 切換繁中 / English
 
-## 安裝與開發
+### Android
 
-### 安裝依賴
+- 橫向畫面遊玩
+- 左下滑動區移動
+- 右下滑動區控制視角
+- 中央快捷欄切換建材
+- 獨立按鈕控制建造、劍、跳躍、攻擊、放置
+
+## 開發
 
 ```powershell
 npm install
 ```
 
-### 本機啟動
-
 ```powershell
 npm start
 ```
-
-### 打包 Windows 安裝程式
 
 ```powershell
 npm run build
 ```
 
-輸出會在 `dist/`。
-
-## GitHub 釋出流程
-
-此專案已提供 GitHub Actions 自動打包流程：
-
-- push tag `v*` 會自動建置 Windows 安裝程式
-- workflow 會建立 GitHub Release
-- 安裝檔會自動附加到 Release
-
-### 建立新版本
-
 ```powershell
-git add .
-git commit -m "Release 1.3.0"
-git tag v1.3.0
-git push origin main --tags
+npm run android:release
 ```
 
-## 專案結構
+## 發版與網站同步
 
-- `index.html`: 主介面
-- `styles.css`: UI 樣式
-- `game.js`: 遊戲邏輯
-- `main.js`: Electron 啟動入口
-- `assets/`: 本地素材
+GitHub Release workflow 會在推送 `v*` tag 時建立新版 Release。
 
-## 目前版本
+- Windows 安裝包會額外輸出固定檔名 `AFTER.SPACE.Setup.Latest.exe`
+- 官方網站直接連到 `latest/download`，所以每次發版後網站下載按鈕會自動對應到最新版本
+- GitHub Pages 只部署 `docs/` 內的官方網站內容
 
-目前倉庫整理版本為 `1.3.0`。
+## 重要檔案
+
+- `index.html`: 遊戲 UI 與註冊畫面
+- `styles.css`: 桌機與手機 HUD 樣式
+- `game.js`: 遊戲主邏輯
+- `main.js`: Electron 啟動程式
+- `docs/after-space/`: 官方網站
+- `android/`: Capacitor Android 專案

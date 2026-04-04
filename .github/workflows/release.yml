@@ -27,6 +27,13 @@ jobs:
       - name: Build installer
         run: npm run build
 
+      - name: Prepare stable website asset names
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem dist\*.exe | Select-Object -First 1
+          if (-not $exe) { throw "Windows installer not found in dist" }
+          Copy-Item $exe.FullName dist\AFTER.SPACE.Setup.Latest.exe -Force
+
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
