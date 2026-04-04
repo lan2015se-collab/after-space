@@ -316,6 +316,12 @@ input[type="password"] {
   line-height: 1.7;
 }
 
+.setting-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
 .hud {
   position: absolute;
   inset: 0;
