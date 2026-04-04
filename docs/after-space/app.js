@@ -1,14 +1,14 @@
 const RELEASES = {
-  latestVersion: "1.4.2",
+  latestVersion: "1.4.3",
   repo: "https://github.com/lan2015se-collab/after-space",
   downloads: {
     windows: {
-      version: "1.4.2",
+      version: "1.4.3",
       path: "https://github.com/lan2015se-collab/after-space/releases/latest/download/AFTER.SPACE.Setup.Latest.exe"
     },
     android: {
       available: true,
-      version: "1.4.2",
+      version: "1.4.3",
       path: "https://github.com/lan2015se-collab/after-space/releases/latest/download/app-release.apk"
     }
   }

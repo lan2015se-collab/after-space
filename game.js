@@ -1,7 +1,7 @@
 ﻿import * as THREE from "./vendor/three.module.js";
 
 const K={acc:"after-space-account",set:"after-space-settings",lang:"after-space-language",world:"after-space-world"};
-const APP_VERSION="1.4.2";
+const APP_VERSION="1.4.3";
 const UPDATE_REPO="lan2015se-collab/after-space";
 const UPDATE_API=`https://api.github.com/repos/${UPDATE_REPO}/releases/latest`;
 const UPDATE_PAGE=`https://github.com/${UPDATE_REPO}/releases/latest`;

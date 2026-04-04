@@ -1,6 +1,6 @@
 {
   "name": "after-space",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "AFTER SPACE installer build source",
   "main": "main.js",
   "author": "Codex",
@@ -59,6 +59,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "shortcutName": "AFTER SPACE",
+      "include": "build/installer.nsh",
       "installerIcon": "build/app-icon.ico",
       "uninstallerIcon": "build/app-icon.ico",
       "installerHeaderIcon": "build/app-icon.ico",
