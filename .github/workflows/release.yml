@@ -25,7 +25,7 @@ jobs:
         run: npm ci
 
       - name: Build installer
-        run: npm run build
+        run: npx electron-builder --win nsis --publish never
 
       - name: Prepare stable website asset names
         shell: pwsh
