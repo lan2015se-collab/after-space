@@ -12,7 +12,8 @@
     "prepare:mobile": "powershell -ExecutionPolicy Bypass -File scripts/prepare-mobile.ps1",
     "android:sync": "npm run prepare:mobile && npx cap sync android",
     "android:apk": "npm run android:sync && powershell -ExecutionPolicy Bypass -File scripts/build-android.ps1",
-    "android:release": "npm run android:sync && powershell -ExecutionPolicy Bypass -File scripts/build-android-release.ps1"
+    "android:release": "npm run android:sync && powershell -ExecutionPolicy Bypass -File scripts/build-android-release.ps1",
+    "release:all": "powershell -ExecutionPolicy Bypass -File scripts/release-all.ps1"
   },
   "dependencies": {
     "@capacitor/android": "^8.3.0",

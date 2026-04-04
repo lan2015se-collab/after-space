@@ -8,7 +8,7 @@ AFTER SPACE 是一款以 Electron、Three.js 與 Capacitor 製作的方塊生存
 - 多世界存檔
 - 超大型方塊地圖與區塊載入
 - 日夜循環、怪物、生存戰鬥
-- 第三人稱與第一人稱切換
+- 第一人稱與第三人稱切換
 - 手機觸控 HUD、滑動移動、建造選單
 - GitHub Pages 官方網站與下載頁
 
@@ -51,13 +51,16 @@ npm run build
 npm run android:release
 ```
 
+```powershell
+npm run release:all
+```
+
 ## 發版與網站同步
 
-GitHub Release workflow 會在推送 `v*` tag 時建立新版 Release。
-
+- GitHub Pages 只部署 `docs/` 內的官方網站
+- 官方網站下載按鈕會連到 `lan2015se-collab/after-space` 的最新 Release
 - Windows 安裝包會額外輸出固定檔名 `AFTER.SPACE.Setup.Latest.exe`
-- 官方網站直接連到 `latest/download`，所以每次發版後網站下載按鈕會自動對應到最新版本
-- GitHub Pages 只部署 `docs/` 內的官方網站內容
+- 本機可直接執行 `npm run release:all`，一次完成 Windows 安裝包、Android APK、GitHub Release 與網站下載同步
 
 ## 重要檔案
 
